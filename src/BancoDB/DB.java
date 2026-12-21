@@ -1,7 +1,5 @@
 package BancoDB;
 
-import BancoDB.DbException;
-
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.sql.*;
